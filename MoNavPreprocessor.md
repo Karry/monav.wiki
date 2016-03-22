@@ -7,9 +7,9 @@ The preprocessor comes in two shapes: a console version as well as a GUI version
 # Details
 
 A single MoNav map package consists of several modules, at least one module for each category:
- 1 Routing Module: ( [[Router]] + [GPS Lookup](GPSLookup) )
+ 1 Routing Module: ( [[Router]] + [[GPS Lookup|GPSLookup]] )
  1 Rendering Module: ( [[Renderer]] )
- 1 Address Lookup Module: ( [[Address Lookup|Address Lookup]] )
+ 1 Address Lookup Module: ( [[Address Lookup|AddressLookup]] )
 
 The user can switch between modules on-the-fly, therefore it makes sense to bundle different modules into a single map package, e.g. bicycle and motorcar routing.
 
@@ -112,7 +112,7 @@ Many plugins also provide console commands to set some or all of their settings 
 || ||--add-language||adds a language to the language list||name[## Things that can ( and will ) go wrong
 
  - The application may crash. Since this software is still in its beta phase, this will happen sometimes. Apart from bugs, this can happen if:
-  - You ran out of RAM: Happens often for larger data sets. Consult [[Mo Nav]] and the plugin's pages for pointers on how much RAM is needed.
+  - You ran out of RAM: Happens often for larger data sets. Consult [[MoNav]] and the plugin's pages for pointers on how much RAM is needed.
   - You did not set up your system for the plugin, e.g.: The MapnikRenderer requires a postgrseql database and correct stylesheets, fonts, coastlines and input plugins.
  - You get an error message. Hopefully this error message helps you solve the problem.
  - You did not compile the application properly.

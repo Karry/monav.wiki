@@ -1,6 +1,6 @@
 # Introduction
 
-The MapnikRenderer uses Mapnik, pgsql and postgis to precompute all tiles necessary to paint the area covered by the data. This means the user has to set up a functional pgsql database to use the [[Mo Nav Preprocessor|Preprocesor]].
+The MapnikRenderer uses Mapnik, pgsql and postgis to precompute all tiles necessary to paint the area covered by the data. This means the user has to set up a functional pgsql database to use the [[MoNavPreprocessor]].
 
 ## Note
 

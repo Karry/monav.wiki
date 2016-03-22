@@ -4,4 +4,5 @@ The plugin has to provide meaningful suggestions for a given user input as well 
 
 ## Current Implementations
 
- - [[Unicode Tournament Trie]]
+ - [[UnicodeTournamentTrie]]
+ 

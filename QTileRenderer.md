@@ -4,7 +4,7 @@ The QTileRenderer renders tiles based on vector data as they are needed. Data fr
 
 # Technical Details
 
-It shares much of its codebase with the [[Mapnik Renderer]]. Where the MapnikRenderer would fetch a tile from disk, the QTileRenderer draws the tile on the fly.
+It shares much of its codebase with the [[MapnikRenderer]]. Where the MapnikRenderer would fetch a tile from disk, the QTileRenderer draws the tile on the fly.
 
 Drawing tiles and displaying them is used instead of drawing directly to the screen as it allows the slow vector drawing operations to be done infrequently and the tiles to be cached for subsequent refreshes.
 

@@ -4,5 +4,6 @@ The renderer has to render a part of the map, route overlays, source, target and
 
 ## Current Implementations
 
- - [[Mapnik Renderer]]
- - [- [QTileRenderer](OSMRenderer])
+ - [MapnikRenderer]
+ - [OSMRenderer]
+ - [QTileRenderer]

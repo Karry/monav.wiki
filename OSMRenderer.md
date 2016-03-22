@@ -5,7 +5,7 @@ The OSMRenderer fetches the map directly from the OpenStreetMap server and thus 
 
 # Details
 
-It shares most of its codebase with the [[Mapnik Renderer]], differing only in the method of fetching the tiles: While the MapnikRenderer fetches the tiles from a precomputed file, the OSMRenderer fetches them from the OpenStreetMap server.
+It shares most of its codebase with the [[MapnikRenderer]], differing only in the method of fetching the tiles: While the MapnikRenderer fetches the tiles from a precomputed file, the OSMRenderer fetches them from the OpenStreetMap server.
 
 In addition to this a 50MB disk cache is used as well as a memory cache.
 

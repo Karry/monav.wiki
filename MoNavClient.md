@@ -1,6 +1,6 @@
 # Overview
 
-The client application is the one that end users usually notice as being MoNav. It makes use of the data preprocessed by the [[Mo Nav Preprocessor|Preprocessor]]]. This data is required to display maps, search for addresses, and to compute routes.
+The client application is the one that end users usually notice as being MoNav. It makes use of the data preprocessed by the [[MoNav Preprocessor|Preprocessor]]]. This data is required to display maps, search for addresses, and to compute routes.
 
 Initially, the client application only uses 3MB cache. It is advised to increase this in the settings to achieve better performance.
 

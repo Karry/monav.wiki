@@ -4,4 +4,5 @@ Given two points situated on two edges the Router has to compute the shortest ro
 
 ## Current Implementations
 
- - [[Contraction Hierarchies]]
+ - [[ContractionHierarchies]]
+ 
