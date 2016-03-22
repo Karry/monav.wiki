@@ -27,10 +27,10 @@ MoNav is based on a diploma [thesis](http://code.google.com/p/monav/downloads/de
 
  - [[Downloads]]
  - [[Plugins]]
- - [[Compile Guide|Compile Guide]]
- - [[Mo Nav Preprocessor|MoNav Preprocessor]]
- - [[Mo Nav Client|MoNav Client]]
- - [[Mo Nav Routing Daemon|MoNav Routing Daemon]]
+ - [[CompileGuide|Compile Guide]]
+ - [[MoNavPreprocessor|MoNav Preprocessor]]
+ - [[MoNavClient|MoNav Client]]
+ - [[MoNavRoutingDaemon|MoNav Routing Daemon]]
 
 ## System Requirements
 
@@ -75,4 +75,4 @@ http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/mainwindowbikeroute.
 
 ## License
 
-All map data displayed in screenshots or available as downloads is licensed as CC-BY-SA by OpenStreetMap and contributors, 
+All map data displayed in screenshots or available as downloads is licensed as CC-BY-SA by OpenStreetMap and contributors,
