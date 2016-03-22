@@ -11,7 +11,7 @@ In addition to this a 50MB disk cache is used as well as a memory cache.
 
 ## Settings
 
-http://monav.googlecode.com/svn/wiki/images/OSMRSettings.png
+[[/images/OSMRSettings.png]]
 
 Choose the desired zoom levels. It is advisable to omit some to allow for quicker zooming. 
 
@@ -19,4 +19,7 @@ Each zoom level is twice the size of the previous zoom level. For a conversion f
 
 ## Screenshots
 
-|| http://monav.googlecode.com/svn/wiki/images/RouteView.png || http://monav.googlecode.com/svn/wiki/images/MapRoute.png || http://monav.googlecode.com/svn/wiki/images/Map.png || 
+[[/images/RouteView.png]]
+[[/images/MapRoute.png]] 
+[[/images/Map.png]]
+

@@ -40,4 +40,4 @@ To accommodate mobile devices a specialized graph is used. The Contraction Hiera
  - The block size can be specified. A value of 12 ( = 4KB ) is recommended for flash memory.
  - The amount of threads used during preprocessing can be limited. Only recommended when running out of RAM during preprocessing.
 
-http://monav.googlecode.com/svn/wiki/images/CHSettings.png
+[[/images/CHSettings.png]]

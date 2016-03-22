@@ -16,13 +16,13 @@ Whenever the map is to be painted, the necessary tiles are fetched from a memory
 
 As the actual painting is done using a QPainter, one can easily switch the rendering engine, e.g.: Raster, OpenGL as described in [## Settings
 
-http://monav.googlecode.com/svn/wiki/images/MRSettings1.png
+[[/images/MRSettings1.png]]
 
  - Specify a directory containing the [http://dejavu-fonts.org/wiki/Main_Page DeJaVu](http://doc.qt.nokia.com/4.6/qapplication.html#setGraphicsSystem]) font
  - Specify the mapnik directory containing its input plugins
  - Specify the mapnik theme file created by following the official guide [OpenStreetMap:Mapnik](http://wiki.openstreetmap.org/wiki/Mapnik)
 
-http://monav.googlecode.com/svn/wiki/images/MRSettings2.png
+[[/images/MRSettings2.png]]
 
  - Choose the desired zoom levels. It is advisable to omit some to allow for quicker zooming.
 
@@ -32,7 +32,7 @@ http://monav.googlecode.com/svn/wiki/images/MRSettings2.png
 
  - Choose an extra margin around the data set that is also rendered.
 
-http://monav.googlecode.com/svn/wiki/images/MRSettings3.png
+[[/images/MRSettings3.png]]
 
  - Choose a tile size ( 256x256 Pixel recommended )
 
@@ -40,7 +40,7 @@ http://monav.googlecode.com/svn/wiki/images/MRSettings3.png
 
  - Choose a margin for each metatile. This is necessary for mapnik to allow labels across metatile boundaries. A larger value is more likely to avoid display glitches. 128 pixels are recommended.
 
-http://monav.googlecode.com/svn/wiki/images/MRSettings4.png
+[[/images/MRSettings4.png]]
 
  - The tiles can be compressed by reducing the color space to 256 colors. Recomended.
  - [PNGCrush](http://pmt.sourceforge.net/pngcrush/) can be used for every tile to further reduce tile size. This takes up a huge amount of time as pngcrush is started for each tile. Be sure to provide pngcrush. Not recomended.
@@ -48,4 +48,6 @@ http://monav.googlecode.com/svn/wiki/images/MRSettings4.png
 
 ## Screenshots
 
-|| http://monav.googlecode.com/svn/wiki/images/RouteView.png || http://monav.googlecode.com/svn/wiki/images/MapRoute.png || http://monav.googlecode.com/svn/wiki/images/Map.png || 
+[[/images/RouteView.png]] 
+[[/images/MapRoute.png]] 
+[[/images/Map.png]] 

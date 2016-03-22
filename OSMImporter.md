@@ -59,7 +59,7 @@ The plugin imports:
 
 ## Settings
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/preprocessor-8.png
+[[/images/screenshots-0.3/preprocessor-8.png]]
 
  - The input .osm or .osm.bz2 XML file or .pbf file has to be specified
  - A speed profile has to be specified

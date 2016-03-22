@@ -10,21 +10,21 @@ Preprocessed map packages are available for download from [monav.openstreetmap.d
 
 At the very first startup, the client application will show a dialog where the user needs to select the directory containing the map packages:
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/datadirectory.png
+[[/images/screenshots-0.3/datadirectory.png]]
 
 Select the package to use during a session from the world map displayed:
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/mapchooserworldmap.png
+[[/images/screenshots-0.3/mapchooserworldmap.png]]
 
 In case the map view is inconvenient, switch it off using the dedicated button and select the package from the list displayed instead:
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/mapchooserlist.png
+[[/images/screenshots-0.3/mapchooserlist.png]]
 
 ## Main Window
 
 After selecting the map package, MoNav will display its main window:
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/mainwindowmapview.png
+[[/images/screenshots-0.3/mainwindowmapview.png]]
 
 On the right hand side, the user finds two zoom button to zoom in and out. On the left hand side, the user finds two buttons to set the source and target for calculating routes. On the top edge a multimode button allows the user to either finish source and target selection, or to set MoNav into routing mode. It will then provide printed route instructions. On the bottom edge, the user can manage bookmarks, pan the map to certain locations, and configure various aspects of MoNav to his likings.
 
@@ -36,7 +36,7 @@ To set the target, choose the red circle button on the left hand side of the scr
 
 At each click on the map, MoNav will automatically create a new route. On mobile devices, MoNav will recompute the route each time it gets a new position information from the GPS subsystem of the device. Here's a bike route from Karlsruhe to Rostock in routing mode, while displaying turn instructions:
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/mainwindowbikeroute.png
+[[/images/screenshots-0.3/mainwindowbikeroute.png]]
 
 
 ### Address search
@@ -44,7 +44,7 @@ http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/mainwindowbikeroute.
 MoNav provides fast address search, filtering the results while you type. The address search can be used to set the source, the target, or routepoints:
 
 <table>
-  <tr><td>http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-addresssearch-praha.png</td></tr>
+  <tr><td>[[/images/screenshots-0.3/client-addresssearch-praha.png]]</td></tr>
 </table>
 
 MoNav currently does not support searching for house numbers or zip codes.
@@ -52,13 +52,13 @@ MoNav currently does not support searching for house numbers or zip codes.
 In case MoNav finds more than one entry for the place name selected, it will display a map where you can toggle through the results using the two arrow buttons. If you found the correct target, select it via the button labeled as »Choose City«:
 
 <table>
-  <tr><td>http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-addresssearch-place-selection.png</td></tr>
+  <tr><td>[[/images/screenshots-0.3/client-addresssearch-place-selection.png]]</td></tr>
 </table>
 
 Searching for the street works the same way, providing a live search while you type. After selecting a street, MoNav will display it highlighted. You can still click on the map to set the target selector to the desired location:
 
 <table>
-  <tr><td>http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-addresssearch-street-selection.png</td></tr>
+  <tr><td>[[/images/screenshots-0.3/client-addresssearch-street-selection.png]]</td></tr>
 </table>
 
 ## Bookmarks
@@ -66,7 +66,7 @@ Searching for the street works the same way, providing a live search while you t
 Bookmarks are used to save your individual points of interest, maybe your home location, locations of your friends and the like.Bookmarks are available for selecting the source, the target, routepoints, and from the goto-menu. Additionally, there's a dedicated button in the main window to open the bookmarks dialog:
 
 <table>
-  <tr><td>http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-bookmarks-dialog.png</td></tr>
+  <tr><td>[[/images/screenshots-0.3/client-bookmarks-dialog.png]]</td></tr>
 </table>
 
 In this dialog, you can add new bookmarks using the source and target. Bookmarks can be deleted and chosen from the list of saved bookmarks. Press select to leave the dialog and to set the bookmark as source, target or map center, depending on the context from which you opened this dialog.
@@ -76,7 +76,7 @@ In this dialog, you can add new bookmarks using the source and target. Bookmarks
 The settings menu provides several sections to configure MoNav to your likings. The most important ones are the settings concerning the map packages, the map modules, and the general settings:
 
 <table>
-  <tr><td>http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-settingsmenu.png</td></tr>
+  <tr><td>[[/images/screenshots-0.3/client-settingsmenu.png]]</td></tr>
 </table>
 
 ### Map Packages
@@ -88,7 +88,7 @@ The map packages dialog will allow you to select the main map repository as desc
 This option allows you to select the modules to use from the chosen mpa package. Some map packages may only provide one option. Others may provide a selection for car, bike, and pedestrian routing, an option to switch between offline vector map rendering and online map tiles from the openstreetmap server, or options concerning the address lookup:
 
 <table>
-  <tr><td>http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-mapmodules-selection.png</td></tr>
+  <tr><td>[[/images/screenshots-0.3/client-mapmodules-selection.png]]</td></tr>
 </table>
 
 ### General Settings
@@ -104,7 +104,7 @@ The icon size can be adjusted so the user interface is either easier to use or l
 On desktop machines, it is recommended to use traditional popup menus. On mobile devices with a touch screen, it is recommended to use overlay menus.
 
 <table>
-  <tr><td>http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-settings-gui.png</td></tr>
+  <tr><td>[[/images/screenshots-0.3/client-settings-gui.png]]</td></tr>
 </table>
 
 ### = Routing =
@@ -112,7 +112,7 @@ On desktop machines, it is recommended to use traditional popup menus. On mobile
 While MoNav provides turn instructions, it usually rotates the map automatically. This might be unwanted, e.g. when using online tiles where text labels will also show rotated, or people who prefer maps which show north up:
 
 <table>
-  <tr><td>http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-settings-routing.png</td></tr>
+  <tr><td>[[/images/screenshots-0.3/client-settings-routing.png]]</td></tr>
 </table>
 
 ### = Logging =
@@ -120,7 +120,7 @@ While MoNav provides turn instructions, it usually rotates the map automatically
 MoNav can record your trips to a GPX trackklog. This feature can be enabled or disabled. A path where the tracklog file should be placed can be selected, and the tracklog can be cleared:
 
 <table>
-  <tr><td>http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-settings-logging.png</td></tr>
+  <tr><td>[[/images/screenshots-0.3/client-settings-logging.png]]</td></tr>
 </table>
 
 A recorded tracklog will be displayed in red colour on top of the map.

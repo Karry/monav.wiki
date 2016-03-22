@@ -22,6 +22,5 @@ Text is currently drawn for placenames only, but not for streets.
 
 ## Screenshots
 
-<table>
-  <tr><td>http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/qtilerenderer-placenames.png</td></tr>
-</table>
+[[/images/screenshots-0.3/qtilerenderer-placenames.png]]
+

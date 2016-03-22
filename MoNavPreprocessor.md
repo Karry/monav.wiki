@@ -15,11 +15,11 @@ The user can switch between modules on-the-fly, therefore it makes sense to bund
 
 ## GUI
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/preprocessor-1.png
+[[/images/screenshots-0.3/preprocessor-1.png]]
 
 You can compile a map package using only the GUI tool. However, if you want to generate huge sets of map packages you should consider using the console version and automate the whole process.
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/preprocessor-2.png
+[[/images/screenshots-0.3/preprocessor-2.png]]
 
 First of all you have to specify the input file. This file will be passed to the importer plugin you will choose later on. Currently [OSM XML](http://wiki.openstreetmap.org/wiki/Data_Primitives) files as well as [PBF](http://wiki.openstreetmap.org/wiki/PBF_Format) files are supported. PBF files have the advantage of being parsed ten times faster. Therefore you should choose the PBF format if possible.
 
@@ -29,7 +29,7 @@ The packaging option packages every module into a MoNavMapModule file. Currently
 
 You also have the option to save and load the settings. This is especially useful if you want to use a specific set of options from the console as you can just specify the settings file to be used.
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/preprocessor-3.png
+[[/images/screenshots-0.3/preprocessor-3.png]]
 
 Here you can choose which plugins to use for each type of module. Also, you can set a name for each module, which will be later displayed to the user. Be sure to also set every plugin's settings before proceeding further.
 
