@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="ISO-8859-1" standalone="yes"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="96.8" height="353.2">
+  <defs> 
+    <marker id="ArrowEnd" viewBox="0 0 10 10" refX="0" refY="5" 
+     markerUnits="strokeWidth" 
+     markerWidth="4" 
+     markerHeight="3" 
+     orient="auto"> 
+        <path d="M 0 0 L 10 5 L 0 10 z" /> 
+    </marker>
+    <marker id="ArrowStart" viewBox="0 0 10 10" refX="10" refY="5" 
+     markerUnits="strokeWidth" 
+     markerWidth="4" 
+     markerHeight="3" 
+     orient="auto"> 
+        <path d="M 10 0 L 0 5 L 10 10 z" /> 
+    </marker> </defs>
+<g>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 16.4 64.2L 48.4 0.200012L 48.4 0.200012"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 64.4 0.200012L 32.4 64.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 80.4 0.200012L 48.4 64.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 24.4 16.2L 88.4 16.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 16.4 32.2L 80.4 32.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 8.39999 48.2L 72.4 48.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 16.4 160.2L 48.4 96.2L 48.4 96.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 64.4 96.2L 32.4 160.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 80.4 96.2L 48.4 160.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 24.4 112.2L 88.4 112.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 16.4 128.2L 80.4 128.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 8.39999 144.2L 72.4 144.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 16.4 256.2L 48.4 192.2L 48.4 192.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 64.4 192.2L 32.4 256.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 80.4 192.2L 48.4 256.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 24.4 208.2L 88.4 208.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 16.4 224.2L 80.4 224.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 8.39999 240.2L 72.4 240.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 0.399994 352.2L 32.4 288.2L 96.4 288.2L 64.4 352.2L 0.399994 352.2"/>
+<path style="stroke:#000080; stroke-width:0.80000000000000004; stroke-linejoin:round; fill:none" d="M 40.4 48.2L 32.4 96.2"/>
+<path style="stroke:#000080; stroke-width:0.80000000000000004; stroke-linejoin:round; fill:none" d="M 56.4 48.2L 96.4 96.2"/>
+<path style="stroke:#a42a2a; stroke-width:0.80000000000000004; stroke-linejoin:round; fill:none" d="M 40.4 144.2L 32.4 192.2"/>
+<path style="stroke:#a42a2a; stroke-width:0.80000000000000004; stroke-linejoin:round; fill:none" d="M 56.4 144.2L 96.4 192.2"/>
+<path style="stroke:#9f1fef; stroke-width:0.80000000000000004; stroke-linejoin:round; fill:none" d="M 40.4 240.2L 32.4 288.2"/>
+<path style="stroke:#9f1fef; stroke-width:0.80000000000000004; stroke-linejoin:round; fill:none" d="M 56.4 240.2L 96.4 288.2"/>
+<path style="stroke:#9f1fef; stroke-width:0.80000000000000004; stroke-linejoin:round; fill:none" d="M 32.4 256.2L 0.399994 352.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 0.399994 64.2L 32.4 0.200012L 96.4 0.200012L 64.4 64.2L 0.399994 64.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 0.399994 160.2L 32.4 96.2L 96.4 96.2L 64.4 160.2L 0.399994 160.2"/>
+<path style="stroke:#000080; stroke-width:0.80000000000000004; stroke-linejoin:round; fill:none" d="M 32.4 64.2L 0.399994 160.2"/>
+<path style="stroke:#000080; stroke-width:0.80000000000000004; stroke-linejoin:round; fill:none" d="M 48.4 64.2L 64.4 160.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 0.399994 256.2L 32.4 192.2L 96.4 192.2L 64.4 256.2L 0.399994 256.2"/>
+<path style="stroke:#a42a2a; stroke-width:0.80000000000000004; stroke-linejoin:round; fill:none" d="M 48.4 160.2L 64.4 256.2"/>
+<path style="stroke:#a42a2a; stroke-width:0.80000000000000004; stroke-linejoin:round; fill:none" d="M 32.4 160.2L 0.399994 256.2"/>
+<path style="stroke:none; fill-rule:evenodd; fill:#bdbdbd" d="M 40.4 48.2L 32.4 64.2L 48.4 64.2L 56.4 48.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 40.4 48.2L 32.4 64.2L 48.4 64.2L 56.4 48.2L 40.4 48.2z"/>
+<path style="stroke:none; fill-rule:evenodd; fill:#bdbdbd" d="M 32.4 32.2L 40.4 16.2L 56.4 16.2L 48.4 32.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 32.4 32.2L 40.4 16.2L 56.4 16.2L 48.4 32.2L 32.4 32.2z"/>
+<path style="stroke:none; fill-rule:evenodd; fill:#bdbdbd" d="M 56.4 16.2L 72.4 16.2L 80.4 0.200012L 64.4 0.200012"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 56.4 16.2L 72.4 16.2L 80.4 0.200012L 64.4 0.200012L 56.4 16.2z"/>
+<path style="stroke:none; fill-rule:evenodd; fill:#bdbdbd" d="M 32.4 160.2L 40.4 144.2L 56.4 144.2L 48.4 160.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 32.4 160.2L 40.4 144.2L 56.4 144.2L 48.4 160.2L 32.4 160.2z"/>
+<path style="stroke:none; fill-rule:evenodd; fill:#bdbdbd" d="M 32.4 128.2L 40.4 112.2L 56.4 112.2L 48.4 128.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 32.4 128.2L 40.4 112.2L 56.4 112.2L 48.4 128.2L 32.4 128.2z"/>
+<path style="stroke:none; fill-rule:evenodd; fill:#bdbdbd" d="M 72.4 112.2L 80.4 96.2L 96.4 96.2L 88.4 112.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 72.4 112.2L 80.4 96.2L 96.4 96.2L 88.4 112.2L 72.4 112.2z"/>
+<path style="stroke:none; fill-rule:evenodd; fill:#bdbdbd" d="M 40.4 240.2L 32.4 256.2L 48.4 256.2L 56.4 240.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 40.4 240.2L 32.4 256.2L 48.4 256.2L 56.4 240.2L 56.4 240.2L 40.4 240.2z"/>
+<path style="stroke:none; fill-rule:evenodd; fill:#bdbdbd" d="M 56.4 208.2L 40.4 208.2L 32.4 224.2L 48.4 224.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 56.4 208.2L 40.4 208.2L 32.4 224.2L 48.4 224.2L 56.4 208.2z"/>
+<path style="stroke:none; fill-rule:evenodd; fill:#bdbdbd" d="M 32.4 224.2L 40.4 208.2L 24.4 208.2L 16.4 224.2"/>
+<path style="stroke:#000000; stroke-width:0.40000000000000002; stroke-linejoin:round; fill:none" d="M 32.4 224.2L 40.4 208.2L 24.4 208.2L 16.4 224.2L 32.4 224.2z"/>
+<path style="stroke:#000080; stroke-width:2; stroke-linejoin:round; fill:none" d="M 16.4 352.2C 16.4 352.2 16.4 352.2 16.4 348.2C 16.4 344.2 16.4 336.2 21.732 330.868C 27.068 325.532 37.732 322.868 41.732 317.532C 45.732 312.2 43.068 304.2 49.732 301.532C 56.4 298.868 72.4 301.532 80.4 302.868C 88.4 304.2 88.4 304.2 88.4 304.2"/>
+<path style="stroke:#000080; stroke-width:2; stroke-linejoin:round; fill:none" d="M 48.4 352.2C 48.4 352.2 48.4 352.2 47.068 349.532C 45.732 346.868 43.068 341.532 44.4 336.2C 45.732 330.868 51.068 325.532 48.4 320.2C 45.732 314.868 35.068 309.532 29.732 306.868C 24.4 304.2 24.4 304.2 24.4 304.2"/>
+<path style="stroke:#ffa400; stroke-width:2; stroke-linejoin:round; fill:none" d="M 72.4 336.2C 72.4 336.2 72.4 336.2 69.732 332.2C 67.068 328.2 61.732 320.2 61.732 312.2C 61.732 304.2 67.068 296.2 69.732 292.2C 72.4 288.2 72.4 288.2 72.4 288.2"/>
+<path style="stroke:#ffa400; stroke-width:2; stroke-linejoin:round; fill:none" d="M 8.39999 336.2C 8.39999 336.2 8.39999 336.2 12.4 336.2C 16.4 336.2 24.4 336.2 33.732 333.532C 43.068 330.868 53.732 325.532 59.068 322.868C 64.4 320.2 64.4 320.2 64.4 320.2"/>
+<path style="stroke:#9f1fef; stroke-width:0.80000000000000004; stroke-linejoin:round; fill:none" d="M 48.4 256.2L 64.4 352.2"/>
+</g>
+</svg>
