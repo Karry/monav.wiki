@@ -15,9 +15,9 @@ MoNav is a Desktop / Mobile application that offers state-of-the-art fast and ex
 
 ## Project Details
 
-In contrast to most commercial and open-source routing applications, MoNav offers exact routing without heuristic assumptions and with very little computational work. Its routing core is based on [[Contraction Hierarchies|Contraction Hierarchies]]
+In contrast to most commercial and open-source routing applications, MoNav offers exact routing without heuristic assumptions and with very little computational work. Its routing core is based on [[Contraction Hierarchies|ContractionHierarchies]]
 
-The application is divided into two parts: The [[Mo Nav Preprocessor|MoNav Preprocessor]] transforms the raw OpenStreetMap data into file formats usable by the [[Mo Nav Client|MoNav Client]] application. The preprocessing is often time consuming and requires larger amounts of memory, as well as a x86-64 OS. The client application on the other hand has very few requirements and can even run on mobile devices.
+The application is divided into two parts: The [[Mo Nav Preprocessor|MoNavPreprocessor]] transforms the raw OpenStreetMap data into file formats usable by the [[MoNav Client|MoNavClient]] application. The preprocessing is often time consuming and requires larger amounts of memory, as well as a x86-64 OS. The client application on the other hand has very few requirements and can even run on mobile devices.
 
 Additionally a routing daemon is available to act as a background route server for other applications. The SVN version of [Marble](http://edu.kde.org/marble/) already supports the routing daemon as a backend.
 
@@ -27,10 +27,10 @@ MoNav is based on a diploma [thesis](http://code.google.com/p/monav/downloads/de
 
  - [[Downloads]]
  - [[Plugins]]
- - [[CompileGuide|Compile Guide]]
- - [[MoNavPreprocessor|MoNav Preprocessor]]
- - [[MoNavClient|MoNav Client]]
- - [[MoNavRoutingDaemon|MoNav Routing Daemon]]
+ - [[Compile Guide|CompileGuide]]
+ - [[MoNav Preprocessor|MoNavPreprocessor]]
+ - [[MoNav Client|MoNavClient]]
+ - [[MoNav Routing Daemon|MoNavRoutingDaemon]]
 
 ## System Requirements
 
