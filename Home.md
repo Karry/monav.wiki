@@ -59,19 +59,19 @@ MoNav is based on a diploma [thesis](http://code.google.com/p/monav/downloads/de
 
 ## Screenshots
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-route-bike.png 
+[[/images/screenshots-0.3/client-route-bike.png]]
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-route-luxembourg-szczecin.png 
+[[/images/screenshots-0.3/client-route-luxembourg-szczecin.png]]
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-addresssearch-praha.png 
+[[/images/screenshots-0.3/client-addresssearch-praha.png]]
 
-http://monav.googlecode.com/svn/wiki/images/RouteDescriptionList.png
+[[/images/RouteDescriptionList.png]]
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/client-settingsmenu.png 
+[[/images/screenshots-0.3/client-settingsmenu.png]]
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/mapchooserworldmap.png
+[[/images/screenshots-0.3/mapchooserworldmap.png]]
 
-http://monav.googlecode.com/svn/wiki/images/screenshots-0.3/mainwindowbikeroute.png 
+[[/images/screenshots-0.3/mainwindowbikeroute.png]]
 
 ## License
 
